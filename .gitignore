@@ -43,6 +43,13 @@
 *.VC.opendb
 .vsconfig
 
+# Archivos generados por Unreal Engine
+MyProject2/Intermediate/
+MyProject2/Saved/
+MyProject2/DerivedDataCache/
+MyProject2/Binaries/
+MyProject2/.vs/
+
 # Precompiled Assets
 SourceArt/**/*.png
 SourceArt/**/*.tga
